@@ -1,0 +1,6 @@
+# _config.yml
+title: Innovación Cognitiva
+description: Ideas sobre innovación y ciencias cognitivas.
+theme: minima
+plugins:
+  - jekyll-feed
